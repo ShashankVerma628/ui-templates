@@ -1,0 +1,48 @@
+.timer_wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+  }
+  
+  .separator {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+  }
+  
+  .timer_block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f3f3f3; /* can be dynamic */
+    padding: 10px 8px;
+    border-radius: 6px;
+    min-width: 50px;
+  }
+  
+  .time_value {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000; /* dynamic color */
+  }
+  
+  .time_label {
+    font-size: 10px;
+    text-transform: uppercase;
+    margin-top: 4px;
+    color: #666; /* dynamic */
+  }
+  
+  .expired_message {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ff4444;
+    text-align: center;
+    margin: 20px 0;
+    padding: 10px;
+    background-color: rgba(255, 68, 68, 0.1);
+    border-radius: 6px;
+    border: 1px solid rgba(255, 68, 68, 0.3);
+  }
+  

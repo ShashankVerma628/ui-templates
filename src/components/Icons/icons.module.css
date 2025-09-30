@@ -1,0 +1,6 @@
+.close_icon{
+    transform: rotate(45deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

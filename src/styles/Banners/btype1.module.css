@@ -1,0 +1,219 @@
+.banner_wrapper {
+  background-color: white;
+  position: fixed;
+  width: 60%;
+  min-height: 400px;
+  top: 50%;
+  left: 50%;
+  opacity: 0;
+  pointer-events: none;
+  overflow: hidden;
+  /* duration is set inline */
+  transition-property: transform, opacity, pointer-events;
+  transition-timing-function: ease-in-out;
+  z-index: 9999;
+}
+
+/* When active (show), opacity + transform will animate */
+.banner_wrapper.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* content layout */
+.banner_container {
+  display: flex;
+  position: relative;
+  height: 100%;
+}
+
+.left_wrapper {
+  width: 70%;
+  height: 100%;
+}
+
+.left_wrapper_container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  /* align-items: center; */
+  padding: 20px 20px;
+}
+
+.right_wrapper {
+  width: 30%;
+  height: 100%;
+}
+
+.close_icon_btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+/* FADE */
+.fade {
+  transform: translate(-50%, -50%);
+  opacity: 0;
+}
+.fade.show {
+  opacity: 1;
+}
+
+ 
+  
+.banner_wrapper {
+  background-color: white;
+  position: fixed;
+  width: 60%;
+  height: 500px;
+  top: 50%;
+  left: 50%;
+  /* center the banner */
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  pointer-events: none;
+  overflow: hidden;
+  /* duration is set inline */
+  transition-property: transform, opacity, pointer-events;
+  transition-timing-function: ease-in-out;
+  z-index: 9999;
+}
+
+/* When active (show), opacity + transform will animate */
+.banner_wrapper.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* content layout */
+.banner_container {
+  display: flex;
+  position: relative;
+  height: 100%;
+}
+
+.left_wrapper {
+  width: 70%;
+  height: 100%;
+}
+
+.left_wrapper_container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  /* align-items: center; */
+  height: 100%;
+}
+
+.right_wrapper {
+  width: 30%;
+  background-color: red;
+  height: 100%;
+}
+
+.close_icon_btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+/* FADE */
+.fade {
+  transform: translate(-50%, -50%);
+  opacity: 0;
+}
+.fade.show {
+  opacity: 1;
+}
+
+/* FROM LEFT */
+.fromLeft {
+  transform: translate(-150%, -50%);
+  opacity: 0;
+}
+.fromLeft.show {
+  transform: translate(-50%, -50%);
+  opacity: 1;
+}
+
+/* FROM RIGHT */
+.fromRight {
+  transform: translate(150%, -50%);
+  opacity: 0;
+}
+.fromRight.show {
+  transform: translate(-50%, -50%);
+  opacity: 1;
+}
+
+/* FROM TOP */
+.fromTop {
+  transform: translate(-50%, -150%);
+  opacity: 0;
+}
+.fromTop.show {
+  transform: translate(-50%, -50%);
+  opacity: 1;
+}
+
+/* FROM BOTTOM */
+.fromBottom {
+  transform: translate(-50%, 150%);
+  opacity: 0;
+}
+.fromBottom.show {
+  transform: translate(-50%, -50%);
+  opacity: 1;
+}
+
+/* NONE — no animation */
+.none {
+  transform: translate(-50%, -50%) !important;
+  transition: none !important;
+}
+.none.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media screen and (max-width: 920px) {
+  .banner_wrapper {
+    width: 80%;
+  }
+}
+
+@media screen and (max-width: 820px) {
+  .right_wrapper{
+    display: none;
+  }
+  .left_wrapper{
+    width: 100%;
+    position: relative;
+  }
+  .left_close_icon_btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    z-index: 900;
+  }
+
+  .banner_wrapper {
+    width: 70%;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .banner_wrapper {
+    width: 90%;
+  }
+}
