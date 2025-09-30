@@ -1,5 +1,5 @@
 import "./index.css";
-import BType1 from "./components/BType1";
+import BType1 from "./components/Banners/BType1";
 import { useEffect, useState } from "react";
 import fontStyles from "./styles/fonts.module.css";
 import { loadFont } from "./hooks/loadFont";
@@ -10,8 +10,9 @@ import {
   themeOrange,
   themeOriginal,
   themePink,
-  // themePurple, 
+  // themePurple,
 } from "./utils/constants";
+import RenderBannersList from "./components/Banners/RenderBannersList";
 
 function App() {
   const [show, setShow] = useState(true);
@@ -34,13 +35,15 @@ function App() {
   const bannerData = {
     name: "testing",
     title: "testing title",
+    banner_type: "type_4",
+    type: "banners",
     settings: {
       title: "Get 20% on All Women's Apparel! Hurry",
-      title_align: 'center',
+      title_align: "center",
       title_text_color: "#222", // Dark gray instead of pure black
       title_text_size: 28, // Bigger heading for impact
       sub_title: "LIMITED TIME OFFER",
-      sub_title_align:'center',
+      sub_title_align: "center",
       sub_title_text_color: "#666", // Softer gray
       sub_title_text_size: 16,
       left_container_settings: {
@@ -48,13 +51,13 @@ function App() {
         left_container_padding_horizontal: 40,
         add_image_background: false,
         left_container_background_color: "#fff",
-        // bg_image_url: "" // if image is present
+        // bg_image_url: "https://picsum.photos/100/100", // if image is present
       },
       font_styles: "Roboto, sans-serif", // Font changes only in title
       show_desc: true,
       desc_settings: {
         desc_text: "Shop your favorites and enjoy an exclusive discount!",
-        desc_align: 'left',
+        desc_align: "left",
         desc_text_color: "#444",
         desc_text_size: 14,
       },
@@ -73,7 +76,7 @@ function App() {
           .replace("T", " "),
         timezone: "",
         show_text_below_time: true,
-        timer_align: 'center',
+        timer_align: "center",
         time_text_color: "#111",
         time_text_size: 16,
         below_text_color: "#555",
@@ -133,7 +136,7 @@ function App() {
       close_icon_settings: {
         color: "#fff",
         size: 30,
-        left_color: "#000"
+        left_color: "#000",
       },
     },
   };
@@ -150,10 +153,9 @@ function App() {
       }}
     >
       {/* Try changing animationType to "fade", "fromLeft", "fromRight", "fromTop", "fromBottom", "none" */}
-      <BType1
+      <RenderBannersList
         show={show}
         bannerData={themedBannerData}
-        // bannerData={bannerData}
         handleClose={closeBanner}
       />
     </div>
