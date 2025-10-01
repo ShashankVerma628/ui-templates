@@ -25,6 +25,8 @@ const Timer1 = ({ data }) => {
     below_text_size,
     block_background_color,
     block_border_size,
+    block_min_width,
+    block_size,
     block_border_color,
     show_expired_time_text,
     expired_time_text_color,
@@ -32,13 +34,18 @@ const Timer1 = ({ data }) => {
     expired_time_text,
   } = data;
 
-  const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, mins: 0, secs: 0 });
+  const [timeLeft, setTimeLeft] = useState({
+    days: 0,
+    hours: 0,
+    mins: 0,
+    secs: 0,
+  });
   const [isExpired, setIsExpired] = useState(false);
 
   // Calculate time remaining
   const calculateTimeLeft = () => {
     let endDate;
-    
+
     if (end_time && end_time.trim()) {
       // Parse the end time
       endDate = dayjs(end_time);
@@ -47,7 +54,7 @@ const Timer1 = ({ data }) => {
       }
     } else {
       // Default: 1 hour from now
-      endDate = dayjs().add(1, 'hour');
+      endDate = dayjs().add(1, "hour");
     }
 
     const now = timezoneStr ? dayjs().tz(timezoneStr) : dayjs();
@@ -69,9 +76,14 @@ const Timer1 = ({ data }) => {
     const updateTimer = () => {
       const time = calculateTimeLeft();
       setTimeLeft(time);
-      
+
       // Check if timer expired
-      if (time.days === 0 && time.hours === 0 && time.mins === 0 && time.secs === 0) {
+      if (
+        time.days === 0 &&
+        time.hours === 0 &&
+        time.mins === 0 &&
+        time.secs === 0
+      ) {
         setIsExpired(true);
       }
     };
@@ -86,7 +98,7 @@ const Timer1 = ({ data }) => {
   }, [end_time, timezoneStr]);
 
   // Format numbers with leading zeros
-  const formatTime = (num) => num.toString().padStart(2, '0');
+  const formatTime = (num) => num.toString().padStart(2, "0");
 
   const time = {
     days: formatTime(timeLeft.days),
@@ -97,14 +109,19 @@ const Timer1 = ({ data }) => {
 
   // Timer block component with styling
   const TimerBlock = ({ value, label, showLabel }) => (
-    <div 
+    <div
       className={styles.timer_block}
       style={{
         backgroundColor: block_background_color || "#f0f0f0",
-        border: `${block_border_size || 0}px solid ${block_border_color || "#000"}`,
+        border: `${block_border_size || 0}px solid ${
+          block_border_color || "#000"
+        }`,
+        minWidth: `${block_min_width || 50}px`,
+        width: `${block_size || 50}px`,
+        height: `${block_size || 50}px`,
       }}
     >
-      <span 
+      <span
         className={styles.time_value}
         style={{
           color: time_text_color || "#000",
@@ -114,7 +131,7 @@ const Timer1 = ({ data }) => {
         {value}
       </span>
       {showLabel && show_text_below_time && (
-        <span 
+        <span
           className={styles.time_label}
           style={{
             color: below_text_color || "gray",
@@ -131,7 +148,7 @@ const Timer1 = ({ data }) => {
   if (isExpired && show_expired_time_text) {
     return (
       <div className={styles.timer_wrapper}>
-        <div 
+        <div
           className={styles.expired_message}
           style={{
             color: expired_time_text_color || "#ff4444",

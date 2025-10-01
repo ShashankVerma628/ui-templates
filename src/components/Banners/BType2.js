@@ -45,6 +45,21 @@ const BType2 = ({
             "left_container_padding_horizontal",
             40
           )}px`,
+          background: getTemplateSettings(
+            settings.left_container_settings,
+            "add_image_background",
+            false
+          )
+            ? `url(${getTemplateSettings(
+                settings.left_container_settings,
+                "bg_image_url",
+                "skdfjklsfdl"
+              )}) no-repeat center/cover`
+            : getTemplateSettings(
+                settings.left_container_settings,
+                "left_container_background_color",
+                "#fff"
+              ),
         }}
       >
         {getTemplateSettings(settings, "show_close_icon", true) && (
@@ -80,6 +95,11 @@ const BType2 = ({
                   "sub_title_text_size",
                   14
                 ),
+                textAlign: getTemplateSettings(
+                  settings,
+                  "sub_title_align",
+                  "center"
+                ),
               }}
             >
               {getTemplateSettings(settings, "sub_title", "ANNOUNCEMENT")}
@@ -93,6 +113,11 @@ const BType2 = ({
                   "#222"
                 ),
                 fontSize: getTemplateSettings(settings, "title_text_size", 32),
+                textAlign: getTemplateSettings(
+                  settings,
+                  "title_align",
+                  "center"
+                ),
               }}
               className={styles.main_heading}
             >
@@ -113,6 +138,11 @@ const BType2 = ({
                     "desc_text_size",
                     16
                   ),
+                  textAlign: getTemplateSettings(
+                    settings.desc_settings,
+                    "desc_align",
+                    "center"
+                  ),
                 }}
               >
                 {getTemplateSettings(
@@ -126,7 +156,22 @@ const BType2 = ({
 
           <div className={styles.action_section}>
             {getTemplateSettings(settings, "enable_timer", false) && (
-              <div className={styles.timer_wrapper}>
+              <div
+                className={styles.timer_wrapper}
+                style={{
+                  display: "flex",
+                  justifyContent: getTemplateSettings(
+                    settings.timer_settings,
+                    "timer_align",
+                    "center"
+                  ),
+                  alignItems: getTemplateSettings(
+                    settings.timer_settings,
+                    "timer_align",
+                    "center"
+                  ),
+                }}
+              >
                 <RenderTimer
                   type="type_1"
                   data={getTemplateSettings(settings, "timer_settings", {})}

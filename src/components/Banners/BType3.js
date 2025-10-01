@@ -45,6 +45,21 @@ const BType3 = ({
             "left_container_padding_horizontal",
             40
           )}px`,
+          background: getTemplateSettings(
+            settings.left_container_settings,
+            "add_image_background",
+            false
+          )
+            ? `url(${getTemplateSettings(
+                settings.left_container_settings,
+                "bg_image_url",
+                "skdfjklsfdl"
+              )}) no-repeat center/cover`
+            : getTemplateSettings(
+                settings.left_container_settings,
+                "left_container_background_color",
+                "#fff"
+              ),
         }}
       >
         {getTemplateSettings(settings, "show_close_icon", true) && (
@@ -79,6 +94,11 @@ const BType3 = ({
                 "sub_title_text_size",
                 14
               ),
+              textAlign: getTemplateSettings(
+                settings,
+                "sub_title_align",
+                "center"
+              ),
             }}
           >
             {getTemplateSettings(settings, "sub_title", "FLASH SALE")}
@@ -88,6 +108,7 @@ const BType3 = ({
             style={{
               color: getTemplateSettings(settings, "title_text_color", "#222"),
               fontSize: getTemplateSettings(settings, "title_text_size", 42),
+              textAlign: getTemplateSettings(settings, "title_align", "center"),
             }}
             className={styles.main_heading}
           >
@@ -108,6 +129,11 @@ const BType3 = ({
                   "desc_text_size",
                   16
                 ),
+                textAlign: getTemplateSettings(
+                  settings.desc_settings,
+                  "desc_align",
+                  "center"
+                ),
               }}
             >
               {getTemplateSettings(
@@ -119,7 +145,22 @@ const BType3 = ({
           )}
 
           {getTemplateSettings(settings, "enable_timer", false) && (
-            <div className={styles.timer_wrapper}>
+            <div
+              className={styles.timer_wrapper}
+              style={{
+                display: "flex",
+                justifyContent: getTemplateSettings(
+                  settings.timer_settings,
+                  "timer_align",
+                  "center"
+                ),
+                alignItems: getTemplateSettings(
+                  settings.timer_settings,
+                  "timer_align",
+                  "center"
+                ),
+              }}
+            >
               <RenderTimer
                 type="type_1"
                 data={getTemplateSettings(settings, "timer_settings", {})}
@@ -127,58 +168,60 @@ const BType3 = ({
             </div>
           )}
 
-          {getTemplateSettings(settings, "show_coupon", false) && (
-            <div className={styles.coupon_wrapper}>
-              <RenderCoupon
-                data={getTemplateSettings(settings, "coupon_settings", {})}
-              />
-            </div>
-          )}
+          <div className={styles.buttons}>
+            {getTemplateSettings(settings, "show_coupon", false) && (
+              <div className={styles.coupon_wrapper}>
+                <RenderCoupon
+                  data={getTemplateSettings(settings, "coupon_settings", {})}
+                />
+              </div>
+            )}
 
-          {getTemplateSettings(settings, "show_button", true) && (
-            <div className={styles.button_wrapper}>
-              <RenderButton
-                type={getTemplateSettings(
-                  settings.button_settings,
-                  "button_type",
-                  "primary"
-                )}
-                text={getTemplateSettings(
-                  settings.button_settings,
-                  "button_text",
-                  "Claim Offer"
-                )}
-                customStyles={{
-                  color: getTemplateSettings(
+            {getTemplateSettings(settings, "show_button", true) && (
+              <div className={styles.button_wrapper}>
+                <RenderButton
+                  type={getTemplateSettings(
                     settings.button_settings,
-                    "button_text_color",
-                    "#fff"
-                  ),
-                  background: getTemplateSettings(
+                    "button_type",
+                    "primary"
+                  )}
+                  text={getTemplateSettings(
                     settings.button_settings,
-                    "button_bg_color",
-                    "#000"
-                  ),
-                  border: `${getTemplateSettings(
-                    settings.button_settings,
-                    "button_border_size",
-                    0
-                  )}px ${getTemplateSettings(
-                    settings.button_settings,
-                    "button_border_type",
-                    "solid"
-                  )} ${getTemplateSettings(
-                    settings.button_settings,
-                    "button_border_color",
-                    "#000"
-                  )}`,
-                  padding: "16px 48px",
-                  fontSize: "18px",
-                  fontWeight: "600",
-                }}
-              />
-            </div>
-          )}
+                    "button_text",
+                    "Claim Offer"
+                  )}
+                  customStyles={{
+                    color: getTemplateSettings(
+                      settings.button_settings,
+                      "button_text_color",
+                      "#fff"
+                    ),
+                    background: getTemplateSettings(
+                      settings.button_settings,
+                      "button_bg_color",
+                      "#000"
+                    ),
+                    border: `${getTemplateSettings(
+                      settings.button_settings,
+                      "button_border_size",
+                      0
+                    )}px ${getTemplateSettings(
+                      settings.button_settings,
+                      "button_border_type",
+                      "solid"
+                    )} ${getTemplateSettings(
+                      settings.button_settings,
+                      "button_border_color",
+                      "#000"
+                    )}`,
+                    padding: "16px 48px",
+                    fontSize: "18px",
+                    fontWeight: "600",
+                  }}
+                />
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </div>

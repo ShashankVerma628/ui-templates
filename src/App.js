@@ -28,14 +28,14 @@ function App() {
   };
 
   // Pick a theme (from the ones we created: themeBlue, themeGreen, themePink, etc.)
-  const selectedTheme = themeOriginal;
+  const selectedTheme = themeOrange;
 
   // Now pass themedBannerData to your Banner component
 
   const bannerData = {
     name: "testing",
-    title: "testing title",
-    banner_type: "type_4",
+    title: 'title',
+    banner_type: "type_2",
     type: "banners",
     settings: {
       title: "Get 20% on All Women's Apparel! Hurry",
@@ -50,14 +50,14 @@ function App() {
         left_container_padding_vertical: 40,
         left_container_padding_horizontal: 40,
         add_image_background: false,
-        left_container_background_color: "#fff",
-        // bg_image_url: "https://picsum.photos/100/100", // if image is present
+        left_container_background_color: "#ddd",
+        // bg_image_url: "https://picsum.photos/1100/1100", // if image is present
       },
       font_styles: "Roboto, sans-serif", // Font changes only in title
       show_desc: true,
       desc_settings: {
         desc_text: "Shop your favorites and enjoy an exclusive discount!",
-        desc_align: "left",
+        desc_align: "center",
         desc_text_color: "#444",
         desc_text_size: 14,
       },
@@ -82,6 +82,7 @@ function App() {
         below_text_color: "#555",
         below_text_size: 12,
         block_background_color: "#f8f9fa",
+        block_size: 60,
         block_border_size: 1,
         block_border_color: "#ddd",
         show_expired_time_text: true,
@@ -128,7 +129,7 @@ function App() {
         button_text: "Shop Now",
         button_text_color: "#fff",
         button_bg_color: "#000",
-        button_border_size: 0,
+        button_border_size: 1,
         button_border_color: "#000",
         button_border_type: "solid",
       },

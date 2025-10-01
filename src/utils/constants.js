@@ -55,6 +55,7 @@ export const templates = [
         below_text_color: "#555",
         below_text_size: 12,
         block_background_color: "#f8f9fa",
+        block_size: 50, // minimum -> 50
         block_border_size: 1,
         block_border_color: "#ddd",
         show_expired_time_text: true,
@@ -110,6 +111,424 @@ export const templates = [
       close_icon_settings: {
         color: "#fff",
         size: 20,
+      },
+    },
+  },
+  // Type 1
+  {
+    name: "testing",
+    title: "testing title",
+    banner_type: "type_1",
+    type: "banners",
+    settings: {
+      title: "Get 20% on All Women's Apparel! Hurry",
+      title_align: "center",
+      title_text_color: "#222", // Dark gray instead of pure black
+      title_text_size: 28, // Bigger heading for impact
+      sub_title: "LIMITED TIME OFFER",
+      sub_title_align: "center",
+      sub_title_text_color: "#666", // Softer gray
+      sub_title_text_size: 16,
+      left_container_settings: {
+        left_container_padding_vertical: 40,
+        left_container_padding_horizontal: 40,
+        add_image_background: false,
+        left_container_background_color: "#fff",
+        // bg_image_url: "https://picsum.photos/100/100", // if image is present
+      },
+      font_styles: "Roboto, sans-serif", // Font changes only in title
+      show_desc: true,
+      desc_settings: {
+        desc_text: "Shop your favorites and enjoy an exclusive discount!",
+        desc_align: "left",
+        desc_text_color: "#444",
+        desc_text_size: 14,
+      },
+      enable_timer: true,
+      timer_settings: {
+        timer_type: "type1",
+        show_days: true,
+        days_text: "Days",
+        hours_text: "Hours",
+        mins_text: "Mins",
+        sec_text: "Secs",
+        start_time: new Date().toISOString().slice(0, 19).replace("T", " "),
+        end_time: new Date(Date.now() + 3 * 24 * 60 * 60 * 1000)
+          .toISOString()
+          .slice(0, 19)
+          .replace("T", " "),
+        timezone: "",
+        show_text_below_time: true,
+        timer_align: "center",
+        time_text_color: "#111",
+        time_text_size: 16,
+        below_text_color: "#555",
+        below_text_size: 12,
+        block_background_color: "#f8f9fa",
+        block_size: 50, // minimum -> 50
+        block_border_size: 1,
+        block_border_color: "#ddd",
+        show_expired_time_text: true,
+        expired_time_text_color: "#c0392b",
+        expired_time_text_size: 16,
+        expired_time_text: "Sale has ended!",
+      },
+      show_coupon: true,
+      coupon_settings: {
+        coupon_type: "type1",
+        coupon_code_text: "COUPONCODE",
+        border_size: 1,
+        border_color: "#000",
+        border_type: "dashed", // dotted or solid or none
+        padding_vertical: 10,
+        padding_horizontal: 20,
+        copied_text: "bruh!!!",
+        copied_bg_color: "red",
+        copied_text_color: "#fff",
+        copied_border_type: "solid",
+        copied_border_color: "red",
+        copied_border_size: 1,
+        coupon_code_bg_color: "transparent",
+        coupon_code_text_color: "#000",
+      },
+      show_right_container: true,
+      show_right_on_mobile: false,
+      right_container_settings: {
+        show_image: false, // true doesn't work''''''''''''
+        image_url:
+          "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%236a11cb;stop-opacity:1' /><stop offset='100%' style='stop-color:%232575fc;stop-opacity:1' /></linearGradient></defs><rect width='100%' height='100%' fill='url(%23grad)' /></svg>",
+        image_fit: "cover",
+        background_color:
+          "linear-gradient(90deg, rgba(28, 26, 26, 1) 0%, rgba(240, 240, 240, 1) 100%)",
+      },
+      enable_banner_animation: true,
+      banner_animation_settings: {
+        animation_type: "fade",
+        animation_duration: 1,
+      },
+      show_button: true,
+      button_settings: {
+        button_type: "primary",
+        button_text: "Shop Now",
+        button_text_color: "#fff",
+        button_bg_color: "#000",
+        button_border_size: 0,
+        button_border_color: "#000",
+        button_border_type: "solid",
+      },
+      show_close_icon: true,
+      close_icon_settings: {
+        color: "#fff",
+        size: 30,
+        left_color: "#000",
+      },
+    },
+  },
+  // Type 2
+  {
+    name: "testing",
+    banner_type: "type_2",
+    type: "banners",
+    settings: {
+      title: "Get 20% on All Women's Apparel! Hurry",
+      title_align: "left",
+      title_text_color: "#222", // Dark gray instead of pure black
+      title_text_size: 28, // Bigger heading for impact
+      sub_title: "LIMITED TIME OFFER",
+      sub_title_align: "left",
+      sub_title_text_color: "#666", // Softer gray
+      sub_title_text_size: 16,
+      left_container_settings: {
+        left_container_padding_vertical: 40,
+        left_container_padding_horizontal: 40,
+        add_image_background: false,
+        left_container_background_color: "#ddd",
+        // bg_image_url: "https://picsum.photos/1100/1100", // if image is present
+      },
+      font_styles: "Roboto, sans-serif", // Font changes only in title
+      show_desc: true,
+      desc_settings: {
+        desc_text: "Shop your favorites and enjoy an exclusive discount!",
+        desc_align: "left",
+        desc_text_color: "#444",
+        desc_text_size: 14,
+      },
+      enable_timer: true,
+      timer_settings: {
+        timer_type: "type1",
+        show_days: true,
+        days_text: "Days",
+        hours_text: "Hours",
+        mins_text: "Mins",
+        sec_text: "Secs",
+        start_time: new Date().toISOString().slice(0, 19).replace("T", " "),
+        end_time: new Date(Date.now() + 3 * 24 * 60 * 60 * 1000)
+          .toISOString()
+          .slice(0, 19)
+          .replace("T", " "),
+        timezone: "",
+        show_text_below_time: true,
+        timer_align: "center",
+        time_text_color: "#111",
+        time_text_size: 16,
+        below_text_color: "#555",
+        below_text_size: 12,
+        block_background_color: "#f8f9fa",
+        block_size: 50, // minimum -> 50
+        block_border_size: 1,
+        block_border_color: "#ddd",
+        show_expired_time_text: true,
+        expired_time_text_color: "#c0392b",
+        expired_time_text_size: 16,
+        expired_time_text: "Sale has ended!",
+      },
+      show_coupon: true,
+      coupon_settings: {
+        coupon_type: "type1",
+        coupon_code_text: "COUPONCODE",
+        border_size: 1,
+        border_color: "#000",
+        border_type: "dashed", // dotted or solid or none
+        padding_vertical: 10,
+        padding_horizontal: 20,
+        copied_text: "bruh!!!",
+        copied_bg_color: "red",
+        copied_text_color: "#fff",
+        copied_border_type: "solid",
+        copied_border_color: "red",
+        copied_border_size: 1,
+        coupon_code_bg_color: "transparent",
+        coupon_code_text_color: "#000",
+      },
+      show_right_container: true,
+      show_right_on_mobile: false,
+      right_container_settings: {
+        show_image: false,
+        image_url:
+          "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%236a11cb;stop-opacity:1' /><stop offset='100%' style='stop-color:%232575fc;stop-opacity:1' /></linearGradient></defs><rect width='100%' height='100%' fill='url(%23grad)' /></svg>",
+        image_fit: "cover",
+        background_color:
+          "linear-gradient(90deg, rgba(28, 26, 26, 1) 0%, rgba(240, 240, 240, 1) 100%)",
+      },
+      enable_banner_animation: true,
+      banner_animation_settings: {
+        animation_type: "fade",
+        animation_duration: 1,
+      },
+      show_button: true,
+      button_settings: {
+        button_type: "primary",
+        button_text: "Shop Now",
+        button_text_color: "#fff",
+        button_bg_color: "#000",
+        button_border_size: 0,
+        button_border_color: "#000",
+        button_border_type: "solid",
+      },
+      show_close_icon: true,
+      close_icon_settings: {
+        color: "#fff",
+        size: 30,
+        left_color: "#000",
+      },
+    },
+  },
+  // Type 3
+  {
+    name: "testing",
+    banner_type: "type_3",
+    type: "banners",
+    settings: {
+      title: "Get 20% on All Women's Apparel! Hurry",
+      title_align: "center",
+      title_text_color: "#222", // Dark gray instead of pure black
+      title_text_size: 28, // Bigger heading for impact
+      sub_title: "LIMITED TIME OFFER",
+      sub_title_align: "center",
+      sub_title_text_color: "#666", // Softer gray
+      sub_title_text_size: 16,
+      left_container_settings: {
+        left_container_padding_vertical: 40,
+        left_container_padding_horizontal: 40, // doesn't work********
+        add_image_background: false,
+        left_container_background_color: "#ddd",
+        // bg_image_url: "https://picsum.photos/1100/1100", // if image is present
+      },
+      font_styles: "Relaway, sans-serif", // Font changes only in title
+      show_desc: true,
+      desc_settings: {
+        desc_text: "Shop your favorites and enjoy an exclusive discount!",
+        desc_align: "center",
+        desc_text_color: "#444",
+        desc_text_size: 14,
+      },
+      enable_timer: true,
+      timer_settings: {
+        timer_type: "type1",
+        show_days: true,
+        days_text: "Days",
+        hours_text: "Hours",
+        mins_text: "Mins",
+        sec_text: "Secs",
+        start_time: new Date().toISOString().slice(0, 19).replace("T", " "),
+        end_time: new Date(Date.now() + 3 * 24 * 60 * 60 * 1000)
+          .toISOString()
+          .slice(0, 19)
+          .replace("T", " "),
+        timezone: "",
+        show_text_below_time: true,
+        timer_align: "center",
+        time_text_color: "#111",
+        time_text_size: 26,
+        below_text_color: "#555",
+        below_text_size: 12,
+        block_background_color: "#f8f9fa",
+        block_size: 70,
+        block_border_size: 1,
+        block_border_color: "#ddd",
+        show_expired_time_text: true,
+        expired_time_text_color: "#c0392b",
+        expired_time_text_size: 16,
+        expired_time_text: "Sale has ended!",
+      },
+      show_coupon: true,
+      coupon_settings: {
+        coupon_type: "type1",
+        coupon_code_text: "COUPONCODE",
+        border_size: 1,
+        border_color: "#000",
+        border_type: "dashed", // dotted or solid or none
+        padding_vertical: 10,
+        padding_horizontal: 20,
+        copied_text: "bruh!!!",
+        copied_bg_color: "red",
+        copied_text_color: "#fff",
+        copied_border_type: "solid",
+        copied_border_color: "red",
+        copied_border_size: 1,
+        coupon_code_bg_color: "transparent",
+        coupon_code_text_color: "#000",
+      },
+      enable_banner_animation: true,
+      banner_animation_settings: {
+        animation_type: "fade",
+        animation_duration: 1,
+      },
+      show_button: true,
+      button_settings: {
+        button_type: "primary",
+        button_text: "Shop Now",
+        button_text_color: "#fff",
+        button_bg_color: "#000",
+        button_border_size: 1,
+        button_border_color: "#000",
+        button_border_type: "solid",
+      },
+      show_close_icon: true,
+      close_icon_settings: {
+        color: "#fff",
+        size: 30,
+        left_color: "#000",
+      },
+    },
+  },
+  //Type 4
+  {
+    name: "testing",
+    title: 'title',
+    banner_type: "type_4",
+    type: "banners",
+    settings: {
+      title: "Get 20% on All Women's Apparel! Hurry",
+      title_align: "center",
+      title_text_color: "#222", // Dark gray instead of pure black
+      title_text_size: 28, // Bigger heading for impact
+      sub_title: "LIMITED TIME OFFER",
+      sub_title_align: "center",
+      sub_title_text_color: "#666", // Softer gray
+      sub_title_text_size: 16,
+      left_container_settings: {
+        left_container_padding_vertical: 40,
+        left_container_padding_horizontal: 40,
+        add_image_background: false,
+        left_container_background_color: "#ddd",
+        // bg_image_url: "https://picsum.photos/1100/1100", // if image is present
+      },
+      font_styles: "Roboto, sans-serif", // Font changes only in title
+      show_desc: true,
+      desc_settings: {
+        desc_text: "Shop your favorites and enjoy an exclusive discount!",
+        desc_align: "center",
+        desc_text_color: "#444",
+        desc_text_size: 14,
+      },
+      enable_timer: true,
+      timer_settings: {
+        timer_type: "type1",
+        show_days: true,
+        days_text: "Days",
+        hours_text: "Hours",
+        mins_text: "Mins",
+        sec_text: "Secs",
+        start_time: new Date().toISOString().slice(0, 19).replace("T", " "),
+        end_time: new Date(Date.now() + 3 * 24 * 60 * 60 * 1000)
+          .toISOString()
+          .slice(0, 19)
+          .replace("T", " "),
+        timezone: "",
+        show_text_below_time: true,
+        timer_align: "center",
+        time_text_color: "#111",
+        time_text_size: 16,
+        below_text_color: "#555",
+        below_text_size: 12,
+        block_background_color: "#f8f9fa",
+        block_size: 60,
+        block_border_size: 1,
+        block_border_color: "#ddd",
+        show_expired_time_text: true,
+        expired_time_text_color: "#c0392b",
+        expired_time_text_size: 16,
+        expired_time_text: "Sale has ended!",
+      },
+      show_coupon: true,
+      coupon_settings: {
+        coupon_type: "type1",
+        coupon_code_text: "COUPONCODE",
+        border_size: 1,
+        border_color: "#000",
+        border_type: "dashed", // dotted or solid or none
+        padding_vertical: 10,
+        padding_horizontal: 20,
+        copied_text: "bruh!!!",
+        copied_bg_color: "red",
+        copied_text_color: "#fff",
+        copied_border_type: "solid",
+        copied_border_color: "red",
+        copied_border_size: 1,
+        coupon_code_bg_color: "transparent",
+        coupon_code_text_color: "#000",
+      },
+      enable_banner_animation: true,
+      banner_animation_settings: {
+        animation_type: "fade",
+        animation_duration: 1,
+      },
+      show_button: true,
+      button_settings: {
+        button_type: "primary",
+        button_text: "Shop Now",
+        button_text_color: "#fff",
+        button_bg_color: "#000",
+        button_border_size: 1,
+        button_border_color: "#000",
+        button_border_type: "solid",
+      },
+      show_close_icon: true,
+      close_icon_settings: {
+        color: "#fff",
+        size: 30,
+        left_color: "#000",
       },
     },
   },
@@ -338,11 +757,11 @@ export const themeOriginal = {
   title: "testing title",
   settings: {
     title: "Get 20% on All Women's Apparel! Hurry",
-    title_align: 'center',
+    title_align: "center",
     title_text_color: "#222", // Dark gray instead of pure black
     title_text_size: 28, // Bigger heading for impact
     sub_title: "LIMITED TIME OFFER",
-    sub_title_align:'center',
+    sub_title_align: "center",
     sub_title_text_color: "#666", // Softer gray
     sub_title_text_size: 16,
     left_container_settings: {
@@ -356,7 +775,7 @@ export const themeOriginal = {
     show_desc: true,
     desc_settings: {
       desc_text: "Shop your favorites and enjoy an exclusive discount!",
-      desc_align: 'left',
+      desc_align: "left",
       desc_text_color: "#444",
       desc_text_size: 14,
     },
@@ -375,7 +794,7 @@ export const themeOriginal = {
         .replace("T", " "),
       timezone: "",
       show_text_below_time: true,
-      timer_align: 'center',
+      timer_align: "center",
       time_text_color: "#111",
       time_text_size: 16,
       below_text_color: "#555",
@@ -435,7 +854,7 @@ export const themeOriginal = {
     close_icon_settings: {
       color: "#fff",
       size: 30,
-      left_color: "#000"
+      left_color: "#000",
     },
   },
 };

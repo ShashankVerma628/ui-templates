@@ -15,7 +15,7 @@
 
 .banner_container {
   position: relative;
-  max-width: 900px;
+  max-width: 850px;
   width: 100%;
   border-radius: 16px;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
@@ -132,7 +132,17 @@
 }
 
 /* Responsive */
+@media (max-width: 900px) {
+  .banner_container {
+    width: 90%;
+  }
+}
+
 @media (max-width: 768px) {
+  .banner_container {
+    width: 80%;
+  }
+  
   .content_wrapper {
     flex-direction: column;
     gap: 24px;
@@ -145,5 +155,11 @@
 
   .main_heading {
     font-size: 24px !important;
+  }
+}
+
+@media (max-width: 450px) {
+  .banner_container {
+    width: 100%;
   }
 }
